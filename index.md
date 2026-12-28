@@ -1,5 +1,5 @@
 ## 我的公众号订阅列表
-更新时间: Sun Dec 27 03:57:19 UTC 2026
+更新时间: Mon Dec 28 04:25:10 UTC 2026
 
 - [DeNora迪诺拉](https://rsshub.app/wechat/msghistory/DeNoraChina)
 - [马赫内托特殊阳极](https://rsshub.app/wechat/msghistory/MAGNETOSpecialAnodes)
